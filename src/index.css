@@ -1,0 +1,50 @@
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card-title {
+  color: #ff6f61;
+}
+
+.card-text {
+  color: #555;
+}
+
+.btn-warning {
+  background-color: #ff6f61;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #ff3b2e;
+}
+
+body {
+  background: #fff5e6;
+}
+
+.brand-dot {
+  width: .6rem; height: .6rem; background: #ffc107;
+  box-shadow: 0 0 0 .25rem rgba(255,193,7,.15);
+}
+.brand-spark:hover .brand-dot {
+  animation: brandPulse 1s ease-in-out infinite;
+}
+@keyframes brandPulse {
+  0%, 100% { box-shadow: 0 0 0 .25rem rgba(255,193,7,.15); transform: scale(1); }
+  50% { box-shadow: 0 0 0 .45rem rgba(255,193,7,.25); transform: scale(1.15); }
+}
+
+.card-rotate {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform-origin: center bottom;
+}
+.card-rotate:hover {
+  transform: translateY(-8px) rotate(2deg); /* small tilt */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2) !important;
+}
